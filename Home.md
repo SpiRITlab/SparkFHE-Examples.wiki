@@ -43,6 +43,8 @@ mvn install:install-file -DgroupId=YOUR_GROUP -DartifactId=YOUR_ARTIFACT -Dversi
 The repository url you just created is https://raw.github.com/ORGANIZATION/REPO/BRANCH
 
 such as
+
+```
 repositories {
     maven {
         url "https://raw.githubusercontent.com/ORGANIZATION/REPO/BRANCH"
@@ -51,3 +53,4 @@ repositories {
     // must be the last
     mavenCentral()
 }
+```
