@@ -40,4 +40,4 @@ mvn install:install-file -DgroupId=YOUR_GROUP -DartifactId=YOUR_ARTIFACT -Dversi
 
 ## Reference your jar from a different project
 
-The repository url you just created is https://raw.github.com/YOUR_ORGANIZATION/YOUR_ARTIFACT/repository/
+The repository url you just created is https://raw.github.com/ORGANIZATION/REPO/BRANCH/YOUR_ORGANIZATION/YOUR_ARTIFACT/repository/
