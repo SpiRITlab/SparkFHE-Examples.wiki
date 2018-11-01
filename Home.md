@@ -4,7 +4,7 @@
 
 (note: replace `ORGANIZATION` and `PROJECT`)
 
-`git clone git clone git@github.com:ORGANIZATION/PROJECT.git my-repository`
+`git clone git@github.com:ORGANIZATION/PROJECT.git my-repository`
 
 ## Cd into it
 
