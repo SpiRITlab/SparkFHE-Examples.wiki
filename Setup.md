@@ -1,11 +1,5 @@
 You can download these packages and libraries from [our Maven repo](https://github.com/SpiRITlab/SparkFHE-Maven-Repo).
 
-# [SparkFHE-Examples](https://github.com/SpiRITlab/SparkFHE-Examples)
-You can download the jar file for SparkFHE examples from [here](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/tree/master/spiritlab/sparkfhe/sparkfhe-examples/1.0-SNAPSHOT). Pick one that looks like 
-```bash
-sparkfhe-examples-1.0-20181207.083730.jar
-```
-
 # [Spark Distribution](https://github.com/SpiRITlab/spark)
 1. Our code is written based on the Spark 3.0.0-SNAPSHOT with Scala-2.12. Therefore, you will need to use a Spark distribution we released. <br>
 [Download Spark-3.0.0-SNAPSHOT Distribution](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/spiritlab/sparkfhe/research/spark-3.0.0-SNAPSHOT-bin-SparkFHE.tgz)
@@ -44,13 +38,29 @@ Url https://github.com/SpiRITlab/spark.git
 Type --help for more information.
 ```
 
+
+
+# [SparkFHE-Examples](https://github.com/SpiRITlab/SparkFHE-Examples)
+You can download the jar file for SparkFHE examples from [here](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/tree/master/spiritlab/sparkfhe/sparkfhe-examples/1.0-SNAPSHOT). Pick one that looks like 
+```bash
+sparkfhe-examples-1.0-20181207.083730.jar
+```
+Put the sparkfhe-examples jar file into spark-3.0.0-SNAPSHOT-bin-SparkFHE/jars/
+
 # [SparkFHE Spark Plugin](https://github.com/SpiRITlab/SparkFHE-Plugin)
 You can download the jar file for SparkFHE Spark Plugin from [here](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/tree/master/spiritlab/sparkfhe/spark-fhe_2.12/1.0-SNAPSHOT). Pick one that looks like
 ```bash
 spark-fhe_2.12-1.0-20181211.062907-1.jar
 ```
+Put the spark-fhe jar file into spark-3.0.0-SNAPSHOT-bin-SparkFHE/jars/
 
-# SparkFHE shared library and Java API
+# SparkFHE Java API and C++ shared library
+For the SparkFHE Java API, you can download the jar file from [here](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/tree/master/spiritlab/sparkfhe/sparkfhe-api/1.0-SNAPSHOT). You need to pick one looks like 
+```bash
+sparkfhe-api-1.0-20181207.083754.jar
+```
+Put the sparkfhe-api jar file into spark-3.0.0-SNAPSHOT-bin-SparkFHE/jars/
+
 
 To download the appropriate SparkFHE shared library, you need to determine your hardware by running
 ```bash
@@ -63,8 +73,3 @@ OS name: "mac os x", version: "10.14.1", arch: "x86_64", family: "mac"
 
 [MAC OSX (family:mac, arch:x86_64)](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/libSparkFHE/libSparkFHE-mac-x86_64.zip)
 [Linux (family:unix, arch:amd64)](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/blob/master/libSparkFHE/libSparkFHE-unix-amd64.zip)
-
-For the SparkFHE Java API, you can download the jar file from [here](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/tree/master/spiritlab/sparkfhe/sparkfhe-api/1.0-SNAPSHOT). You need to pick one looks like 
-```bash
-sparkfhe-api-1.0-20181207.083754.jar
-```
