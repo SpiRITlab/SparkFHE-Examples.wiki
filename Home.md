@@ -1,1 +1,1 @@
-* [Setup the environment]()
+* [Setup the environment](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/Setup)
