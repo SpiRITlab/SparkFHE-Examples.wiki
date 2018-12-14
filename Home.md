@@ -5,14 +5,14 @@ Prerequisites:
 
 For Linux users, you can run this script
 ```bash
-wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/scripts/pre_install_debian.bash
+wget https://raw.githubusercontent.com/SpiRITlab/SparkFHE-Examples/master/scripts/pre_install_debian.bash
 bash pre_install_debian.bash
 ```
 Mac OSX users can install these packages using Homebrew.
 
 Install shared libraries
 ```bash
-wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/scripts/install_shared_libraries.bash
+wget https://raw.githubusercontent.com/SpiRITlab/SparkFHE-Examples/master/scripts/install_shared_libraries.bash
 bash install_shared_libraries.bash
 ```
 
