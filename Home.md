@@ -19,15 +19,10 @@ wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash
 ```
 
-Install shared libraries
-```bash
-wget https://raw.githubusercontent.com/SpiRITlab/SparkFHE-Examples/master/scripts/install_shared_libraries.bash
-bash install_shared_libraries.bash
-```
-
 When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then
 ```bash
 cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/scripts
+bash install_shared_libraries.bash
 bash mySparkSubmit.bash
 ```
 
