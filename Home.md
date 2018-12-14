@@ -1,3 +1,6 @@
+Recommended:
+- Ubuntu 18.04 LTS
+
 Prerequisites: 
 - Maven (version >= 3.3.9)
 - openjdk-8-jdk and oracle-java8-installer
