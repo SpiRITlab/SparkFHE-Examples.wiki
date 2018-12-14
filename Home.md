@@ -21,6 +21,7 @@ After, we need to install shared libraries as dependencies (Boost, GoogleTest, G
 bash install_shared_libraries.bash
 ```
 
+# Run Demo code
 After installed all dependencies, run the following command:
 ```bash
 bash mySparkSubmit.bash
