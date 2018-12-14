@@ -1,3 +1,4 @@
+# Installation
 Run the following commands
 ```bash
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
@@ -27,6 +28,7 @@ bash mySparkSubmit.bash
 
 This script will generate key pair and example ciphertexts. Then, the script will perform two sets of FHE operations over encrypted data.
 
+# Test Outputs
 * Basic FHE arithmetic over two encrypted numbers
 ```bash
 enc(1) + enc(0)
