@@ -4,7 +4,7 @@ Recommended:
 Prerequisites: 
 - Maven (version >= 3.3.9)
 - openjdk-8-jdk and oracle-java8-installer
-- unzip libz-dev git vim build-essential m4 libpcre3-dev gcc-8 g++-8 cmake gradle python-dev 
+- unzip libz-dev git build-essential m4 libpcre3-dev gcc-8 g++-8 cmake python-dev 
 
 For Linux users, you can run this script
 ```bash
