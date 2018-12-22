@@ -24,7 +24,7 @@ bash install_shared_libraries.bash
 # Run Demo code
 After installed all dependencies, run the following command:
 ```bash
-bash mySparkSubmit.bash
+bash mySparkSubmitLocal.bash
 ```
 
 This script will generate key pair and example ciphertexts. Then, the script will perform two sets of FHE operations over encrypted data.
