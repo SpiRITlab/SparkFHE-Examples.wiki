@@ -2,7 +2,7 @@
 Run the following commands
 ```bash
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
-bash TestDrive.bash
+bash TestDrive.bash all
 ```
 When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all build tools. 
 ```bash
