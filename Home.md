@@ -18,12 +18,14 @@ We recommend the following OS and Prerequisites. Mac OSX users can install these
 
 After, we need to install shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc)
 ```bash
+cd setup
 bash install_shared_libraries.bash
 ```
 
 # Run Demo code
 After installed all dependencies, run the following command:
 ```bash
+cd spark
 bash mySparkSubmitLocal.bash
 ```
 
