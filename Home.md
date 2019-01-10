@@ -6,7 +6,7 @@ bash TestDrive.bash all
 ```
 When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all build tools. 
 ```bash
-cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/setup/scripts
+cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash pre_install_debian.bash
 ```
 We recommend the following OS and Prerequisites. Mac OSX users can install these packages using Homebrew.
