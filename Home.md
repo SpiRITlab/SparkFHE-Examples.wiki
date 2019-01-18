@@ -1,4 +1,7 @@
 # Installation
+Prerequisite: 
+ - Mac OSX: Homebrew (see https://brew.sh) 
+
 Run the following commands
 ```bash
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
