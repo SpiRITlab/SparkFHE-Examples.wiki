@@ -4,7 +4,7 @@ Run the following commands
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash all
 ```
-When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc). 
+When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc). Note, the "install_shared_libraries.bash" will take a while. 
 ```bash
 cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
@@ -19,7 +19,10 @@ bash mySparkSubmitLocal.bash
 
 This script will generate key pair and example ciphertexts. Then, the script will perform two sets of FHE operations over encrypted data.
 
+
+
 # Test Outputs
+Note, you have to find these outputs from all the spark messages. If you don't care about the spark outputs, you may use "2 >/dev/null" to redirect them to the null device. 
 * Basic FHE arithmetic over two encrypted numbers
 ```bash
 enc(1) + enc(0)
