@@ -4,20 +4,9 @@ Run the following commands
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash all
 ```
-When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all build tools. 
+When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc). 
 ```bash
 cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
-bash pre_install_debian.bash
-```
-We recommend the following OS and Prerequisites. Mac OSX users can install these packages using Homebrew.
-- Mac OSX and Ubuntu 18.04 LTS
-- Maven (version >= 3.3.9)
-- openjdk-8-jdk and oracle-java8-installer
-- unzip libz-dev git build-essential m4 libpcre3-dev gcc-8 g++-8 cmake python-dev 
-
-
-After, we need to install shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc)
-```bash
 bash install_shared_libraries.bash
 ```
 
