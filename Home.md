@@ -1,6 +1,6 @@
 # Installation
 Prerequisite: 
- - Mac OSX: Homebrew (see https://brew.sh) 
+ - Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
 
 Run the following commands
 ```bash
