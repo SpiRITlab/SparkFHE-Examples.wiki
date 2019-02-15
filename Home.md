@@ -1,54 +1,57 @@
 # Installation
-Prerequisite: 
- - Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
+## Prerequisites: 
+Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
 
-Run the following commands
+## Steps:
+Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". 
 ```bash
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash all
 ```
-When this script finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". Then run the following commands to install all shared libraries as dependencies (Boost, GoogleTest, GMP, NTL, HELib, etc). Note, the "install_shared_libraries.bash" will take a while. 
+Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
 cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
 
 # Run Demo code
-After installed all dependencies, run the following command:
+If you have followed the Installation instructions shown above successfully, you are ready to give our demo code a run. There are two ways of doing this, running the demo code locally or in a clustered environment. If a job is split up into many slices, it will be running using multi-threading (on local machine) or distributed systems (in clustered environment). 
+
+## Run Demo in Local Environment
+Running the demo locally is quite straight forward, just type in the following commands. 
 ```bash
 cd ../spark
 bash mySparkSubmitLocal.bash
 ```
-
-This script will generate key pair and example ciphertexts. Then, the script will perform two sets of FHE operations over encrypted data.
-
-
+## Run Demo in Clustered Environment 
+If you would like to explore the option of running the above test examples in a clustered environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md) for more instructions. 
 
 # Test Outputs
-Note, you have to find these outputs from all the spark messages. If you don't care about the spark outputs, you may use "2 >/dev/null" to redirect them to the null device. 
-* Basic FHE arithmetic over two encrypted numbers
+By default, the demo output will contain both the SparkFHE output as well as the Spark output. Some may find it hard to see the SparkFHE output "sandwiched" between the Spark outputs. If this is the case for you, feel free to hide the Spark output using "2 >/dev/null" to redirect them to the null device. Getting back to the SparkFHE output, you should expect the following examples: 
+
+##  Basic FHE arithmetic over two encrypted numbers
+Test case(s): 
 ```bash
 enc(1) + enc(0)
 enc(1) * enc(0)
 enc(1) - enc(0)
 ```
-You should be able to see the following from Spark's output:
+SparkFHE outputs:
 ```bash
 Homomorphic Addition:1
 Homomorphic Multiplication:0
 Homomorphic Subtraction:1
 ```
 
-
-* Dot-Product of two vectors of encrypted numbers
+## Dot-Product of two vectors of encrypted numbers
+Test case(s): 
 ```bash
 vec_a: (0,1,2,3,4) 
 vec_b: (4,3,2,1,0)
 ```
-You should be able to see the following from Spark's output:
+SparkFHE outputs:
 ```bash
 Dot product: 10
 ```
 
-# Run Demo in Clustered Environment 
-If you would like to explore the option of running the above test example in a clustered environment, please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md). 
+### Thank you for taking an interested in the SparkFHE project. Feel free to contribute and leave a comment if you have any questions or suggestions. 
