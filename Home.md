@@ -49,3 +49,6 @@ You should be able to see the following from Spark's output:
 ```bash
 Dot product: 10
 ```
+
+# Running in Clustered Environment 
+If you would like to explore the option of running the above test example in a clustered environment, please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md). 
