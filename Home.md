@@ -1,8 +1,8 @@
 # Installation
-## Prerequisites: 
-Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
 
-## Steps:
+## Option 1: Direct installation on your system
+### Prerequisites: Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
+
 Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". 
 ```bash
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
@@ -14,7 +14,7 @@ cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
 
-## Or use our docker image
+## Option 2: Use our docker image
 ```
 docker pull sparkfhe/sparkfhe-dist:latest
 docker run -it sparkfhe/sparkfhe-dist:latest
