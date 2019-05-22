@@ -1,6 +1,7 @@
 # Installation
 
 ## Option 1: Use our docker image
+We assume your have Docker engine installed.
 ```
 docker pull sparkfhe/sparkfhe-dist:latest
 docker run -it sparkfhe/sparkfhe-dist:latest
