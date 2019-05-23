@@ -62,4 +62,27 @@ SparkFHE outputs:
 Dot product: 10
 ```
 
+## Upgrade the installed distribution
+If you want to upgrade your SparkFHE distribution, you can download the lastest TestDrive.bash script.
+```
+wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
+```
+Then, run the corresponding commands:
+#### Upgrade SparkFHE-API, SparkFHE-Examples, and SparkFHE-Plugin
+```
+bash TestDrive.bash dependencies
+```
+
+#### Upgrade libSparkFHE shared library
+```
+bash TestDrive.bash lib
+```
+
+#### Upgrade SparkFHE-Addon
+This can be done by git commands.
+```
+cd SparkFHE-Addon
+git pull
+```
+
 ### Thank you for taking an interested in the SparkFHE project. Feel free to contribute and leave a comment if you have any questions or suggestions. 
