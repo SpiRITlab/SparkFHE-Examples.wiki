@@ -38,7 +38,6 @@ This demo will perform the following operations:
 * Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers)
 * Basic arithmetic operations over ciphertexts (1+0, 1*0, 1-0)
 * Compute dot-product (or inner-product) over the two vectors of encrypted numbers
-See the expected outputs in 
 
 ## Run Demo in Clustered Environment 
 If you would like to explore the option of running the above test examples in a clustered environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md) for more instructions. 
