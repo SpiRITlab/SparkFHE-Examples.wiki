@@ -32,6 +32,13 @@ Running the demo locally is quite straight forward, just type in the following c
 cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark
 bash mySparkSubmitLocal.bash
 ```
+This demo will perform the following operations:
+* Basic arithmetic operations over plaintexts (testing whether Spark is able to use our library)
+* Key generation (produce a key pair in /spark-3.0.0-SNAPSHOT-bin-SparkFHE/gen/keys/)
+* Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers)
+* Basic arithmetic operations over ciphertexts (1+0, 1*0, 1-0)
+* Compute dot-product (or inner-product) over the two vectors of encrypted numbers
+
 ## Run Demo in Clustered Environment 
 If you would like to explore the option of running the above test examples in a clustered environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md) for more instructions. 
 
