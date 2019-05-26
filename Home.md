@@ -35,7 +35,7 @@ bash mySparkSubmitLocal.bash
 This demo will perform the following operations:
 * Basic arithmetic operations over plaintexts (testing whether Spark is able to use our library)
 * Key generation (produce a key pair in /spark-3.0.0-SNAPSHOT-bin-SparkFHE/gen/keys/)
-* Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers)
+* Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers; generated ciphertexts are in /spark-3.0.0-SNAPSHOT-bin-SparkFHE/gen/records/)
 * Basic arithmetic operations over ciphertexts (1+0, 1*0, 1-0)
 * Compute dot-product (or inner-product) over the two vectors of encrypted numbers
 
