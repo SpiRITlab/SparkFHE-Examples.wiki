@@ -25,4 +25,4 @@ export LD_LIBRARY_PATH=/usr/local/lib:/usr/lib
 sudo cp /usr/local/opt/gcc\@8/lib/gcc/8/libstdc++.6.dylib /usr/lib
 ```
 In mac due to Apple System Integrity Protection /usr/lib is not editable.
-So, to make it editable go to recovery mode and execute "csrutil disable" on terminal. 
+So, to make it editable go to recovery mode and execute ```csrutil disable``` on terminal. 
