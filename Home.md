@@ -86,4 +86,7 @@ cd SparkFHE-Addon
 git pull
 ```
 
-### Thank you for taking an interested in the SparkFHE project. You may check the [Errors&Fixes](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/Errors-and-Fixes) page if you run into any problem. Feel free to contribute and leave a comment if you have any questions or suggestions. 
+### Thank you for taking an interested in the SparkFHE project. 
+You may check the [Errors&Fixes](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/Errors-and-Fixes) page if you run into any problem. 
+
+Feel free to contribute and leave a comment if you have any questions or suggestions. 
