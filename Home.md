@@ -29,7 +29,7 @@ If you have followed the Installation instructions shown above successfully, you
 ## Run Demo in Local Environment
 Running the demo locally is quite straight forward, just type in the following commands. 
 ```bash
-cd ../spark
+cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark
 bash mySparkSubmitLocal.bash
 ```
 ## Run Demo in Clustered Environment 
