@@ -20,6 +20,7 @@ Next, run the following commands to install all shared libraries as dependencies
 cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
+Note, if you have access to our C++ shared library, you can also softlink the "libSparkFHE" folder here and avoid this step.
 
 
 # Run Demo code
