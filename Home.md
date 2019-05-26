@@ -17,14 +17,14 @@ bash TestDrive.bash all
 ```
 Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
-cd spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
+cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
 Note, if you have access to our C++ shared library, you can also softlink the "libSparkFHE" folder here and avoid this step.
 
 
 # Run Demo code
-If you have followed the Installation instructions shown above successfully, you are ready to give our demo code a run. There are two ways of doing this, running the demo code locally or in a clustered environment. If a job is split up into many slices, it will be running using multi-threading (on local machine) or distributed systems (in clustered environment). 
+If you have followed the Installation instructions shown above successfully, you are ready to give our demo code a run. There are two ways of doing this, running the demo code locally or in a clustered environment. If a job is split up into many slices, it will be running using multi-threading (on local machine) or distributed systems (in cluster environment). 
 
 ## Run Demo in Local Environment
 Running the demo locally is quite straight forward, just type in the following commands. 
