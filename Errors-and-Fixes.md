@@ -14,16 +14,3 @@ Then run
 ```
 sudo xcode-select --switch /Library/Developer/CommandLineTools
 ```
-
-#### Failed to run the demo due to wrong reference to libstdc++ library
-```
-Symbol not found: __ZNKSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE3strEv Referenced from: /SparkFHE/spark-3.0.0-SNAPSHOT-bin-SparkFHE/libSparkFHE/lib/libSparkFHE.dylib Expected in: /usr/lib/libstdc++.6.dylib
-```
-
-Run the commands:
-```
-export LD_LIBRARY_PATH=/usr/local/lib:/usr/lib
-sudo cp /usr/local/opt/gcc\@8/lib/gcc/8/libstdc++.6.dylib /usr/lib
-```
-In mac due to Apple System Integrity Protection /usr/lib is not editable.
-So, to make it editable go to recovery mode and execute ```csrutil disable``` on terminal. 
