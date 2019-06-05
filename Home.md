@@ -39,8 +39,8 @@ This demo will perform the following operations:
 * Basic arithmetic operations over ciphertexts (1+0, 1*0, 1-0)
 * Compute dot-product (or inner-product) over the two vectors of encrypted numbers
 
-## Run Demo in Clustered Environment 
-If you would like to explore the option of running the above test examples in a clustered environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md) for more instructions. 
+## Run Demo in Cluster Environment 
+If you would like to explore the option of running the above test examples in a cluster environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/mesos_cluster_setup/README.md) for more instructions. 
 
 # Test Outputs
 By default, the demo output (see [Our Example Run](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/blob/master/docker/ExampleRunOutput.txt)) will contain both the SparkFHE output as well as the Spark output. Some may find it hard to see the SparkFHE output "sandwiched" between the Spark outputs. If this is the case for you, feel free to hide the Spark output using "2 >/dev/null" to redirect them to the null device. Getting back to the SparkFHE output, you should expect the following examples: 
