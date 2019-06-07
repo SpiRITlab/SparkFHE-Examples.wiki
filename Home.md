@@ -20,9 +20,9 @@ Next, run the following commands to install all shared libraries as dependencies
 cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
-Note, if you have access to our C++ shared library, you can also softlink the "libSparkFHE" folder here and avoid this step. Also, if you are a developer of our C++ shared library, please softlink hadoop to /user/local/lib. Our CMake configuration file will look for libhdfs.so and include files from this directory.
+Note, if you have access to our C++ shared library, you can also softlink the "libSparkFHE" folder here and avoid this step. Also, if you are a developer of our C++ shared library, please softlink hadoop to /user/local/. Our CMake configuration file will look for libhdfs.so and include files from this directory.
 ```
-sudo ln -s /spark-3.0.0-SNAPSHOT-bin-SparkFHE/hadoop /usr/local/lib/hadoop
+sudo ln -s /spark-3.0.0-SNAPSHOT-bin-SparkFHE/hadoop /usr/local/hadoop
 ```
 
 
