@@ -1,3 +1,14 @@
+## Common Errors or Warnings
+#### unable to load native-hadoop library
+```
+WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable"
+```
+
+**Solution:**
+```
+export LD_LIBRARY_PATH=$HADOOP_HOME/lib/native:$LD_LIBRARY_PATH
+```
+
 ## Errors on Linux
 
 ## Errors on Mac OS X
