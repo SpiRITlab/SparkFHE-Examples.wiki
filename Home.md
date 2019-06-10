@@ -99,4 +99,4 @@ git pull
 ## Thank you for taking an interested in the SparkFHE project. 
 You may check the [Errors&Fixes](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/Errors-and-Fixes) page if you run into any problem. 
 
-Feel free to contribute and leave a comment if you have any questions or suggestions. 
+Feel free to contribute and leave a comment if you have any questions or suggestions, or join us on [Slack](https://join.slack.com/t/sparkfhe/shared_invite/enQtNjQ5OTk2NzIwNzY5LTQ4NDAyMDY5YTQ3MjJkYWQxYzI2OTk0OTYzYmE0NWVlMGIzN2FmM2VkZjQ3NTRmNjAxNDYwMDA3NmNmMDMwNGM). 
