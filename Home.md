@@ -15,6 +15,11 @@ Run the following commands to obtain a distribution version of the SparkFHE proj
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash all
 ```
+If you want to update this script later, you can run
+```
+bash TestDrive.bash selfupdate
+```
+
 Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
 cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
