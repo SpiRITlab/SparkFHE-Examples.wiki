@@ -1,10 +1,10 @@
 # Installation
 
 ## Option 1: Use [our docker image on DockerHub](https://hub.docker.com/r/sparkfhe/sparkfhe-dist)
-We assume your have Docker engine installed. Run the following commands and replace [tagName] with the latest version in https://hub.docker.com/r/sparkfhe/sparkfhe-dist/tags
+We assume your have Docker engine installed. Run the following commands or replace "latest" with other versions in https://hub.docker.com/r/sparkfhe/sparkfhe-dist/tags
 ```
-docker pull sparkfhe/sparkfhe-dist:[tagName]
-docker run -it sparkfhe/sparkfhe-dist:[tagName]
+docker pull sparkfhe/sparkfhe-dist:latest
+docker run -it sparkfhe/sparkfhe-dist:latest
 ```
 
 ## Option 2: Direct installation on your system
