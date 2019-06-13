@@ -15,10 +15,7 @@ Run the following commands to obtain a distribution version of the SparkFHE proj
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 bash TestDrive.bash all
 ```
-If you want to update this script later, you can run
-```
-bash TestDrive.bash selfupdate
-```
+
 
 Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
@@ -79,10 +76,15 @@ Dot product: 10
 ```
 
 # Upgrade the installed distribution
-If you want to upgrade your SparkFHE distribution, you can download the lastest TestDrive.bash script.
+If you want to upgrade your SparkFHE distribution, run this command.
+```
+bash TestDrive.bash selfupdate
+```
+Note, if you have an older version of TestDrive.bash, you need to download a new one.
 ```
 wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
 ```
+
 Then, run the corresponding commands:
 #### Upgrade SparkFHE-API, SparkFHE-Examples, and SparkFHE-Plugin
 ```
