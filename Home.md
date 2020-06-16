@@ -20,7 +20,7 @@ bash TestDrive.bash all
 ```
 
 
-Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
+Next, run the following commands to install all shared libraries as dependencies, such as GoogleTest, GMP, NTL, HELib, SEAL, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
 cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
