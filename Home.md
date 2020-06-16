@@ -12,8 +12,9 @@ docker run -it sparkfhe/sparkfhe-dist:latest
 ## Option 2: Direct installation on your system
 ### Prerequisites: Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
 
-Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". 
+Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.1.0-SNAPSHOT-bin-SparkFHE". We recommend you install the SparkFHE distribution in your home directory. 
 ```bash
+cd ~
 wget https://sparkfhe.s3.amazonaws.com/TestDrive.bash
 bash TestDrive.bash all
 ```
@@ -21,12 +22,12 @@ bash TestDrive.bash all
 
 Next, run the following commands to install all shared libraries as dependencies, such as Boost, GoogleTest, GMP, NTL, HELib, etc. Note, the execution of the bash file, "install_shared_libraries.bash", will take a while. 
 ```bash
-cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
+cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/setup
 bash install_shared_libraries.bash
 ```
 Note, if you have access to our C++ shared library, you can also softlink the "libSparkFHE" folder here and avoid this step. Also, if you are a developer of our C++ shared library, please softlink hadoop to /user/local/. Our CMake configuration file will look for libhdfs.so and include files from this directory.
 ```
-sudo ln -s /spark-3.0.0-SNAPSHOT-bin-SparkFHE/hadoop /usr/local/hadoop
+sudo ln -s ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/hadoop /usr/local/hadoop
 ```
 
 
@@ -36,13 +37,13 @@ If you have followed the Installation instructions shown above successfully, you
 ## Run Demo in Local Environment
 Running the demo locally is quite straight forward, just type in the following commands. 
 ```bash
-cd /spark-3.0.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark
+cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark
 bash mySparkSubmitLocal.bash
 ```
 This demo will perform the following operations:
 * Basic arithmetic operations over plaintexts (testing whether Spark is able to use our library)
-* Key generation (produce a key pair in /spark-3.0.0-SNAPSHOT-bin-SparkFHE/gen/keys/)
-* Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers; generated ciphertexts are in /spark-3.0.0-SNAPSHOT-bin-SparkFHE/gen/records/)
+* Key generation (produce a key pair in ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/gen/keys/)
+* Encrypt and decrypt (produce encryption of 0 and 1, and two vectors of encrypted numbers; generated ciphertexts are in ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/gen/records/)
 * Basic arithmetic operations over ciphertexts (1+0, 1*0, 1-0)
 * Compute dot-product (or inner-product) over the two vectors of encrypted numbers
 
@@ -84,7 +85,7 @@ bash TestDrive.bash selfupdate
 ```
 Note, if you have an older version of TestDrive.bash, you need to download a new one.
 ```
-wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
+wget https://sparkfhe.s3.amazonaws.com/TestDrive.bash
 ```
 
 Then, run the corresponding commands:
