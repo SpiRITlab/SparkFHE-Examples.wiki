@@ -14,7 +14,7 @@ docker run -it sparkfhe/sparkfhe-dist:latest
 
 Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.0.0-SNAPSHOT-bin-SparkFHE". 
 ```bash
-wget https://github.com/SpiRITlab/SparkFHE-Maven-Repo/raw/master/TestDrive.bash
+wget https://sparkfhe.s3.amazonaws.com/TestDrive.bash
 bash TestDrive.bash all
 ```
 
