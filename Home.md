@@ -1,6 +1,6 @@
 Note, you can also join us on [Slack](https://join.slack.com/t/sparkfhe/shared_invite/enQtNjQ5OTk2NzIwNzY5LTQ4NDAyMDY5YTQ3MjJkYWQxYzI2OTk0OTYzYmE0NWVlMGIzN2FmM2VkZjQ3NTRmNjAxNDYwMDA3NmNmMDMwNGM). 
 
-# Installation
+# Installation (see [ChangeLog](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/ChangeLog) for recent changes.)
 
 ## Option 1: Use [our docker image on DockerHub](https://hub.docker.com/r/sparkfhe/sparkfhe-dist)
 We assume your have Docker engine installed. Run the following commands or replace "latest" with other versions in https://hub.docker.com/r/sparkfhe/sparkfhe-dist/tags
