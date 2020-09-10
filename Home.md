@@ -11,7 +11,8 @@ docker run -it sparkfhe/sparkfhe-standalone:latest
 ```
 
 ## Option 2: Direct installation on your system
-### Prerequisites: Mac OSX: Homebrew (see https://brew.sh) and wget ($> brew install wget)
+### Prerequisites: 
+- wget (e.g. Mac OSX: Homebrew, `brew install wget`)
 
 Run the following commands to obtain a distribution version of the SparkFHE project. Once finished, you should see a folder like "spark-3.1.0-SNAPSHOT-bin-SparkFHE". We recommend you install the SparkFHE distribution in your home directory. 
 ```bash
