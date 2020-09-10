@@ -3,11 +3,11 @@ Note, you can also join us on [Slack](https://join.slack.com/t/sparkfhe/shared_i
 # Installation 
 See [ChangeLog](https://github.com/SpiRITlab/SparkFHE-Examples/wiki/ChangeLog) for recent changes.
 
-## Option 1: Use [our docker image on DockerHub](https://hub.docker.com/r/sparkfhe/sparkfhe-dist)
-We assume your have Docker engine installed. Run the following commands or replace "latest" with other versions in https://hub.docker.com/r/sparkfhe/sparkfhe-dist/tags
+## Option 1: Use [our docker image on DockerHub](https://hub.docker.com/r/sparkfhe/sparkfhe-standalone)
+We assume your have Docker engine installed. Run the following commands or replace "latest" with other versions in https://hub.docker.com/r/sparkfhe/sparkfhe-standalone/tags
 ```
-docker pull sparkfhe/sparkfhe-dist:latest
-docker run -it sparkfhe/sparkfhe-dist:latest
+docker pull sparkfhe/sparkfhe-standalone:latest
+docker run -it sparkfhe/sparkfhe-standalone:latest
 ```
 
 ## Option 2: Direct installation on your system
@@ -38,9 +38,15 @@ If you have followed the Installation instructions shown above successfully, you
 ## Run Demo in Local Environment
 Running the demo locally is quite straight forward, just type in the following commands. 
 ```bash
-cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark
-bash mySparkSubmitLocal.bash
+cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/local
+bash mySparkSubmit-HELIB-BGV-Batching.bash
 ```
+In addition, you can try other libraries and schemes:
+```bash
+mySparkSubmit-HELIB-BGV-Batching.bash     mySparkSubmit-HELIB-CKKS-Batching.bash  mySparkSubmit-SEAL-BFV-Nonbatching.bash
+mySparkSubmit-HELIB-BGV-Nonbatching.bash  mySparkSubmit-SEAL-BFV-Batching.bash    mySparkSubmit-SEAL-CKKS-Batching.bash
+```
+
 This demo will perform the following operations:
 * Basic arithmetic operations over plaintexts (testing whether Spark is able to use our library)
 * Key generation (produce a key pair in ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/gen/keys/)
