@@ -11,7 +11,7 @@ Note, make sure the version of Spark used in the script is the same as the one i
 > - [init_cluster_nodes.bash](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/cloudlab/init_cluster_nodes.bash)     
 > - [restart_cluster_nodes.bash](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/cloudlab/restart_cluster_nodes.bash)
 > - [reset_cluster_nodes.bash](https://github.com/SpiRITlab/SparkFHE-Addon/blob/master/scripts/cluster/cloudlab/reset_cluster_nodes.bash)
-- create "myUserName.txt" (only need to be created once) and update/create  "Manifest.xml" in `SparkFHE-Addon/scripts/cluster/cloudlab`
+- create "myUserName.txt" (only need to be created once) and update/create  "Manifest.xml" in `SparkFHE-Addon/scripts/cluster/cloudlab`; **Note**, NEVER commit these files into the repository.
 - initialize the cluster nodes by ```bash init_cluster_nodes.bash```
 > Optional:
 >> - If you reboot the cluster nodes, you need to run ```bash restart_cluster_nodes.bash```
