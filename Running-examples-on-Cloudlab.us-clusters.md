@@ -18,7 +18,8 @@ Note, make sure the version of Spark used in the script is the same as the one i
 >> - If you want to reset HDFS folder on the cluster nodes, you can run ```bash reset_cluster_nodes.bash```
 
 
-## Part 2: On the Master node in your experiment; we use Spark version `3.1.0-SNAPSHOT` as an example.
+## Part 2: On the Master node in your experiment 
+Note, we use Spark version `3.1.0-SNAPSHOT` as an example.
 - ssh into the master node
 - `cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/cluster`
 - upload crypto parameter files to Hadoop distributed file system within your cluster, ```sudo bash uploadSparkFHEaddon.bash```
