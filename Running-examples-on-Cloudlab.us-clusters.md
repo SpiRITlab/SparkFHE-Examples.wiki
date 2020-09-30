@@ -23,5 +23,5 @@ Note, we use Spark version `3.1.0-SNAPSHOT` as an example.
 - ssh into the master node
 - `cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/cluster`
 - upload crypto parameter files to Hadoop distributed file system within your cluster, ```sudo bash uploadSparkFHEaddon.bash```
-- bash mySparkSubmitMesosCluster.bash <MasterNodeFullHostname or MasterNodeIpAddress>
+- ```bash mySparkSubmitMesosCluster.bash <MasterNodeFullHostname or MasterNodeIpAddress>```
 - Note, you need wait for KeyGenExample and then EncDecExample finished before proceeding to other examples.
