@@ -35,6 +35,15 @@ Note, if you have access to our C++ shared library, you can also softlink the "l
 sudo ln -s ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/hadoop /usr/local/hadoop
 ```
 
+## Option 4: Create a cluster on [Cloudlab.us](https://cloudlab.us)
+- You need to create an account on cloudlab.us and join my `iotx` project. Once, you have created an account and request to join my project, I will review and approve the request. Note, you need to add your public key to the cloudlab account because we will use password-less access to all nodes.
+- Look for the project profile `SparkFHE-Mesos-HDFS` and instantiate a new experiment using this profile.
+- Once your experiment has started, you can follow [this instructions](https://github.com/SpiRITlab/SparkFHE-Addon/tree/master/scripts/cluster/cloudlab) to initialize your cluster.
+- ssh into the master node and run the following script to upload crypto parameters to the Hadoop distributed filesystem.
+```bash
+cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/cluster
+sudo bash uploadCryptoParameters.bash
+```
 
 # Run Demo code
 If you have followed the Installation instructions shown above successfully, you are ready to give our demo code a run. There are two ways of doing this, running the demo code locally or in a clustered environment. If a job is split up into many slices, it will be running using multi-threading (on local machine) or distributed systems (in cluster environment). 
@@ -42,7 +51,7 @@ If you have followed the Installation instructions shown above successfully, you
 ## Run Demo in Local Environment
 Running the demo locally is quite straight forward, just type in the following commands. 
 ```bash
-cd ~/spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/local
+cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/local
 bash mySparkSubmit-HELIB-BGV-Batching.bash
 ```
 In addition, you can try other libraries and schemes:
@@ -59,7 +68,11 @@ This demo will perform the following operations:
 * Compute dot-product (or inner-product) over the two vectors of encrypted numbers
 
 ## Run Demo in Cluster Environment 
-If you would like to explore the option of running the above test examples in a cluster environment, additional steps are required. Please go to the following [page](https://github.com/SpiRITlab/SparkFHE-Addon/tree/master/scripts/cluster/cloudlab) for more instructions. 
+If you would like to explore the option of running the above test examples in a cluster environment, additional steps are required. Assumed that you have a cluster running on the cloudlab.us. 
+```bash
+cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/cluster
+bash mySparkSubmitMesosCluster.bash [MesosMasterFullURLName]
+```
 
 # Test Outputs
 By default, the demo output (see [Our Example Run](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/blob/master/docker/ExampleRunOutput.txt)) will contain both the SparkFHE output as well as the Spark output. Some may find it hard to see the SparkFHE output "sandwiched" between the Spark outputs. If this is the case for you, feel free to hide the Spark output using "2 >/dev/null" to redirect them to the null device. Getting back to the SparkFHE output, you should expect the following examples: 
