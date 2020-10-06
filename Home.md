@@ -74,6 +74,8 @@ cd /spark-3.1.0-SNAPSHOT-bin-SparkFHE/SparkFHE-Addon/scripts/spark-submit/cluste
 bash mySparkSubmitMesosCluster.bash [MesosMasterFullURLName]
 ```
 
+You can visit http://[MesosMasterFullURLName]:5050 to see the submitted Spark jobs and http://[MesosMasterFullURLName]:9780 to see the keys and ciphertexts generated from the example runs.
+
 # Test Outputs
 By default, the demo output (see [Our Example Run](https://github.com/SpiRITlab/SparkFHE-Maven-Repo/blob/master/docker/ExampleRunOutput.txt)) will contain both the SparkFHE output as well as the Spark output. Some may find it hard to see the SparkFHE output "sandwiched" between the Spark outputs. If this is the case for you, feel free to hide the Spark output using "2 >/dev/null" to redirect them to the null device. Getting back to the SparkFHE output, you should expect the following examples: 
 
