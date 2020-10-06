@@ -10,6 +10,9 @@ docker pull sparkfhe/sparkfhe-standalone:latest
 docker run -it sparkfhe/sparkfhe-standalone:latest
 ```
 
+## Option 2: Run demo in Kubernetes
+Refer to [our SparkFHE-Addon repository](https://github.com/SpiRITlab/SparkFHE-Addon/tree/master/scripts/cluster/k8s_cluster_setup) for more information.
+
 ## Option 2: Direct installation on your system
 ### Prerequisites: 
 - wget (e.g. Mac OSX: Homebrew, `brew install wget`)
